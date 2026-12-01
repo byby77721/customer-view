@@ -191,3 +191,12 @@ footer>span{margin-top:2px}
 footer .brand-address{max-width:min(80vw,420px);white-space:normal;overflow-wrap:anywhere;text-align:center}
 body.dark-mode .brand-address{color:#c9c5d0}
 @media(max-width:600px){.has-company-address .site-header .brand-name{display:block}.site-header .brand-copy{max-width:30vw}.site-header .brand-name,.site-header .brand-address{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.site-header .brand-address{font-size:8px}}
+
+/* Let each customer product card follow its own content height. */
+.product-grid{align-items:start}
+.product-card{height:auto;align-self:start}
+.product-card-link{display:block;height:auto}
+.product-card .product-body{display:block;flex:initial}
+.product-card .product-body>p{min-height:0}
+.product-card.product-soldout .product-body,.product-card.product-restock .product-body{display:block}
+.product-card.product-soldout .product-body>p,.product-card.product-restock .product-body>p{flex:initial;min-height:0}
