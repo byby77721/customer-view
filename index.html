@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f7f6f2">
+  <title>Good things, gathered · Fieldnote</title><link rel="stylesheet" href="styles.css">
+</head>
+<body class="brand-pending">
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">f.</span><span class="brand-copy"><span class="brand-name">fieldnote</span><span class="brand-address" hidden></span></span></a><nav class="social-links social-links-header" id="headerSocialLinks" aria-label="Social media"></nav><div class="customer-controls"><button type="button" class="theme-toggle" id="themeToggle" aria-label="Mode gelap"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Mode gelap</span></button></div></header>
+  <main>
+    <section class="catalog" id="the-edit"><div class="section-heading"><div class="catalog-controls"><label class="search"><span>&#x2315;</span><input id="searchInput" type="search" placeholder="Cari produk" data-i18n-placeholder="findSomething"></label><button type="button" class="filter-button" id="openFilter" aria-haspopup="dialog" aria-controls="filterDialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16l-6.2 7.1v5.2l-3.6 1.8v-7z"/></svg><span data-i18n="filterButton">Filter</span></button></div><dialog class="filter-dialog" id="filterDialog" aria-labelledby="filterTitle"><div class="filter-dialog-header"><h2 id="filterTitle" data-i18n="filterTitle">Filter</h2><button type="button" class="filter-close" id="closeFilter" aria-label="Close">&#215;</button></div><fieldset><legend data-i18n="categoryLegend">Kategori</legend><div id="categoryRadioOptions" class="radio-options"></div></fieldset><fieldset><legend data-i18n="statusLegend">Status</legend><div id="statusRadioOptions" class="radio-options"></div></fieldset><div class="filter-dialog-actions"><button type="button" class="filter-reset" id="resetFilter" data-i18n="resetFilter">Atur ulang</button><button type="button" class="filter-done" id="doneFilter" data-i18n="doneFilter">Selesai</button></div></dialog>
+      <div id="status" class="status" hidden></div><div id="productGrid" class="product-grid"></div><div id="emptyState" class="empty-state" hidden><div>✳</div><h3 data-i18n="emptyTitle">Belum ada produk</h3><p data-i18n="emptyDescription">Kunjungi kembali nanti untuk melihat pilihan terbaru.</p></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">f.</span><span class="brand-copy"><span class="brand-name"></span><span class="brand-address" hidden></span></span></a><nav class="social-links social-links-footer" id="footerSocialLinks" aria-label="Social media"></nav><div class="language-switch footer-language-switch" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="id" class="active">ID</button></div><span>© 2026 </span></footer>
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+  <script src="analytics.js"></script>
+</body>
+</html>
+
