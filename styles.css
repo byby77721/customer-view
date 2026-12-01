@@ -200,3 +200,4 @@ body.dark-mode .brand-address{color:#c9c5d0}
 .product-card .product-body>p{min-height:0}
 .product-card.product-soldout .product-body,.product-card.product-restock .product-body{display:block}
 .product-card.product-soldout .product-body>p,.product-card.product-restock .product-body>p{flex:initial;min-height:0}
+@media(max-width:600px){.product-grid{grid-template-columns:minmax(0,420px);justify-content:center;gap:16px}.product-card{width:100%;margin-inline:auto}}
