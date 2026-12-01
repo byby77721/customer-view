@@ -1,5 +1,5 @@
 (() => {
-  const ANALYTICS_API_URL = 'https://script.google.com/macros/s/AKfycbynRO2EvpNYIKHZZT62b-dwqkkYVCMW8-UJMb9u7lkEyluSiz4K3zz5-FEfmqiPvMvA/exec';
+  const ANALYTICS_API_URL = 'https://script.google.com/macros/s/AKfycbyEmJFD_WoD3VYgj2quTGRE9HGre2JOy3a7X2eT4G8yqvGNiyVcmjARe2gRTkg7rIPJ/exec';
   const storageKey = 'fieldnoteVisitorId';
   const sessionKey = 'fieldnoteSessionId';
   const makeId = () => crypto.randomUUID ? crypto.randomUUID() : `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
