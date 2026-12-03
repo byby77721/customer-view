@@ -284,3 +284,14 @@ body.dark-mode .catalog-controls{background:var(--paper)}
 body.dark-mode .product-card .product-category{border-color:#49454f;background:#302d35;color:#c9c5d0}
 @media(max-width:600px){.product-card .product-category{min-height:19px;max-height:19px;gap:4px;margin-top:4px;padding:3px 6px;font-size:8px}.product-card .product-category .category-icon{width:9px;height:9px}}
 @media(max-width:370px){.product-card .product-category{max-width:100%;padding-inline:5px;font-size:7px}}
+
+/* Keep the featured label compact and group image tags beside the status. */
+.image-wrap>.featured-tag{top:8px;right:8px;max-width:calc(100% - 66px);gap:4px;padding:5px 7px;font-size:clamp(8px,.75vw,10px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.image-wrap>.featured-tag>span{font-size:10px}
+.image-tags{position:absolute;z-index:5;left:8px;bottom:8px;display:flex;align-items:center;gap:5px;max-width:calc(100% - 16px)}
+.image-tags .status-float{position:static;margin:0;flex:none;padding:5px 7px;font-size:clamp(9px,.8vw,11px);box-shadow:0 2px 6px #17131d24}
+.image-tags .product-category{display:inline-flex;flex:0 1 auto;width:auto;min-width:0;min-height:24px;max-height:24px;margin:0;padding:4px 8px;border-color:#ffffffaa;background:#fffbfff0;color:#49454f;font-size:clamp(8px,.75vw,10px);box-shadow:0 2px 6px #17131d24;backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)}
+.image-tags .product-category span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.image-tags .product-category .category-icon{width:11px;height:11px}
+body.dark-mode .image-tags .product-category{border-color:#ffffff38;background:#211f26ed;color:#e6e1e9}
+@media(max-width:600px){.image-wrap>.featured-tag{top:6px;right:6px;max-width:calc(100% - 56px);padding:4px 6px;font-size:8px}.image-tags{left:6px;bottom:6px;gap:4px;max-width:calc(100% - 12px)}.image-tags .status-float{padding:4px 6px;font-size:9px}.image-tags .product-category{min-height:21px;max-height:21px;padding:3px 6px;font-size:8px}.image-tags .product-category .category-icon{width:9px;height:9px}}
