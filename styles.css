@@ -256,9 +256,10 @@ body.dark-mode .product-card .image-wrap>.status-restock{background:#203d60;colo
 
 /* Keep search and filters visible while the catalog scrolls. */
 .section-heading{display:contents}
-.catalog-controls{position:sticky;top:72px;z-index:90;width:100%;padding:10px 0;margin:0 0 18px;background:var(--paper);box-shadow:0 5px 10px -10px #201a2b66}
-@media(max-width:600px){.catalog-controls{top:64px;padding:8px 0;margin-bottom:14px}}
+.catalog-controls{position:sticky;top:72px;z-index:90;width:100%;padding:0 0 6px;margin:0 0 18px;background:var(--paper);box-shadow:0 5px 10px -10px #201a2b66}
+@media(max-width:600px){.catalog-controls{top:72px;padding:0 0 6px;margin-bottom:14px}}
 body.dark-mode .catalog-controls{background:var(--paper)}
+.catalog{padding-top:8px}
 
 /* Fit product text into the space above the anchored action. */
 .product-card .product-body{min-width:0}
